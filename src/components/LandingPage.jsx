@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import LeftSection from './LeftSection';
 import RightSection from './RightSection';
 import LightningBolt from './LightningBolt';
-import styles from './LandingPage.module.css';
 
 const LandingPage = () => {
     const [expandedSection, setExpandedSection] = useState(null);
@@ -13,7 +12,7 @@ const LandingPage = () => {
         setExpandedSection('left');
         setTimeout(() => {
             navigate('/know-more');
-        }, 900); // 900ms delay for animation
+        }, 900);
     };
 
     const handleRightClick = () => {
@@ -24,7 +23,7 @@ const LandingPage = () => {
     };
 
     return (
-        <div className={styles.container}>
+        <div className="flex w-screen h-screen overflow-hidden relative bg-black flex-col md:flex-row">
             <LeftSection
                 isExpanded={expandedSection === 'left'}
                 isCollapsed={expandedSection === 'right'}
