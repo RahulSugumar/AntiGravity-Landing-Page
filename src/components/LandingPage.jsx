@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import LeftSection from './LeftSection';
 import RightSection from './RightSection';
-import LightningBolt from './LightningBolt';
+
 
 const LandingPage = () => {
     const [expandedSection, setExpandedSection] = useState(null);
@@ -29,7 +29,7 @@ const LandingPage = () => {
                 isCollapsed={expandedSection === 'right'}
                 onClick={handleLeftClick}
             />
-            <LightningBolt expandedSection={expandedSection} />
+
             <RightSection
                 isExpanded={expandedSection === 'right'}
                 isCollapsed={expandedSection === 'left'}
